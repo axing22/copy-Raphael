@@ -1,0 +1,1 @@
+{"error":"Vertex AI 生成失败: [VertexAI.GoogleGenerativeAIError]: exception posting request to model","service":"Google Cloud Vertex AI","suggestion":"请检查 Google Cloud 配置和 API 权限"}
